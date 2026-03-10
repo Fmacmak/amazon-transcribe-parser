@@ -1,13 +1,18 @@
 {
   "name": "amazon-transcribe-parser",
-  "private": true,
+  "description": "Parse Amazon Transcribe JSON into speaker-separated text via web UI and CLI.",
+  "private": false,
   "version": "0.0.0",
   "type": "module",
+  "bin": {
+    "amazon-transcribe-parser": "./bin/amazon-transcribe-parser.js"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cli": "node ./bin/amazon-transcribe-parser.js"
   },
   "dependencies": {
     "react": "^19.2.0",
